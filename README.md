@@ -135,4 +135,4 @@ pagecraft-studio/
 
 ## License
 
-MIT License — Built by [Mohamed Saleh (@OfficialMoSaleh)](https://github.com/OfficialMoSaleh).
+MIT License — Built by [Muhammad Saleh (@OfficialMoSaleh)](https://github.com/OfficialMoSaleh).
